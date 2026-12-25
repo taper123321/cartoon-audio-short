@@ -1,0 +1,198 @@
+{
+ "fps": 30,
+ "frames": 464,
+ "seconds": 15.473,
+ "how": "pauses",
+ "words": [
+  {
+   "w": "Every",
+   "from": 4,
+   "to": 17
+  },
+  {
+   "w": "night",
+   "from": 17,
+   "to": 23
+  },
+  {
+   "w": "at",
+   "from": 23,
+   "to": 28
+  },
+  {
+   "w": "three,",
+   "from": 28,
+   "to": 33
+  },
+  {
+   "w": "someone",
+   "from": 39,
+   "to": 49
+  },
+  {
+   "w": "knocked",
+   "from": 49,
+   "to": 59
+  },
+  {
+   "w": "on",
+   "from": 59,
+   "to": 64
+  },
+  {
+   "w": "Anton's",
+   "from": 64,
+   "to": 74
+  },
+  {
+   "w": "door.",
+   "from": 74,
+   "to": 79
+  },
+  {
+   "w": "Nobody",
+   "from": 91,
+   "to": 107
+  },
+  {
+   "w": "was",
+   "from": 107,
+   "to": 112
+  },
+  {
+   "w": "ever",
+   "from": 112,
+   "to": 123
+  },
+  {
+   "w": "there.",
+   "from": 123,
+   "to": 129
+  },
+  {
+   "w": "So",
+   "from": 141,
+   "to": 146
+  },
+  {
+   "w": "he",
+   "from": 146,
+   "to": 151
+  },
+  {
+   "w": "bought",
+   "from": 151,
+   "to": 157
+  },
+  {
+   "w": "a",
+   "from": 157,
+   "to": 162
+  },
+  {
+   "w": "camera.",
+   "from": 162,
+   "to": 176
+  },
+  {
+   "w": "That",
+   "from": 188,
+   "to": 193
+  },
+  {
+   "w": "night,",
+   "from": 193,
+   "to": 199
+  },
+  {
+   "w": "it",
+   "from": 205,
+   "to": 209
+  },
+  {
+   "w": "recorded",
+   "from": 209,
+   "to": 224
+  },
+  {
+   "w": "everything.",
+   "from": 224,
+   "to": 244
+  },
+  {
+   "w": "At",
+   "from": 256,
+   "to": 261
+  },
+  {
+   "w": "three",
+   "from": 261,
+   "to": 266
+  },
+  {
+   "w": "o'clock,",
+   "from": 266,
+   "to": 276
+  },
+  {
+   "w": "the",
+   "from": 282,
+   "to": 287
+  },
+  {
+   "w": "door",
+   "from": 287,
+   "to": 293
+  },
+  {
+   "w": "opened.",
+   "from": 293,
+   "to": 308
+  },
+  {
+   "w": "Anton",
+   "from": 320,
+   "to": 330
+  },
+  {
+   "w": "walked",
+   "from": 330,
+   "to": 340
+  },
+  {
+   "w": "out...",
+   "from": 340,
+   "to": 345
+  },
+  {
+   "w": "knocked...",
+   "from": 370,
+   "to": 381
+  },
+  {
+   "w": "and",
+   "from": 406,
+   "to": 410
+  },
+  {
+   "w": "went",
+   "from": 410,
+   "to": 415
+  },
+  {
+   "w": "back",
+   "from": 415,
+   "to": 420
+  },
+  {
+   "w": "to",
+   "from": 420,
+   "to": 425
+  },
+  {
+   "w": "bed.",
+   "from": 425,
+   "to": 429
+  }
+ ]
+}

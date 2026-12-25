@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+node_modules/
+.DS_Store
+skills/*/kit/frames/
+skills/*/kit/stills/
+skills/*/kit/out/
+skills/*/kit/work/
+skills/*/kit/voice/
+*.zip

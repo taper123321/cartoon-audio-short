@@ -1,0 +1,10 @@
+{
+  "name": "cartoon-audio-short",
+  "description": "Make a vertical 3D animated short from an idea or a voiceover: ideas, script, characters, sets, sound effects and a finished MP4.",
+  "version": "1.0.0",
+  "author": { "name": "taper123321", "url": "https://github.com/taper123321" },
+  "homepage": "https://github.com/taper123321/cartoon-audio-short",
+  "repository": "https://github.com/taper123321/cartoon-audio-short",
+  "license": "MIT",
+  "keywords": ["animation", "video", "3d", "shorts", "voiceover"]
+}

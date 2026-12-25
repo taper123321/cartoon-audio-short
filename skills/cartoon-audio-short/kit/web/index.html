@@ -1,0 +1,21 @@
+<!doctype html><meta charset="utf-8"><title>Cartoon short</title>
+<style>body{margin:0;background:#181420;color:#eee;font:14px system-ui;display:grid;place-items:center;min-height:100vh}canvas{height:92vh;width:auto;display:block}#bar{width:52vh}</style>
+<canvas id="v"></canvas><input id="bar" type="range" min="0" value="0" hidden>
+<script type="module">
+const q = new URLSearchParams(location.search); window.ready = false;
+try {
+  if (q.has('cast')) { const m = await import('./castsheet.js'); window.castSheet = m.castSheet; }
+  else {
+    const { createEngine } = await import('./engine.js'), { DETAIL } = await import('./sdf.js'); DETAIL.scale = +(q.get('detail') || 1); const story = await import('./story.js');
+    const E = createEngine({ ss: +(q.get('ss') || 1) });
+    let timing = {}; try { timing = await (await fetch('./timing.json')).json(); } catch { }
+    const S = await story.build(E, timing); window.frames = story.FRAMES ?? timing.frames;
+    const view = document.getElementById('v'), vc = view.getContext('2d'); view.width = E.W; view.height = E.H;
+    window.renderFrame = (f) => { vc.drawImage(E.picture(story.frame(S, f, E)), 0, 0); };
+    window.grab = (f, quality = .94) => { window.renderFrame(f); return view.toDataURL('image/jpeg', quality); };
+    if (q.has('preview')) { const b = document.getElementById('bar'); b.hidden = false; b.max = window.frames - 1; b.oninput = () => window.renderFrame(+b.value); }
+    window.renderFrame(0);
+  }
+  window.ready = true;
+} catch (e) { window.failed = String(e.stack || e); console.error(e); }
+</script>

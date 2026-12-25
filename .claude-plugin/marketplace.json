@@ -1,0 +1,12 @@
+{
+  "name": "cartoon-audio-short",
+  "owner": { "name": "taper123321" },
+  "metadata": { "description": "A Claude Code skill that turns a voiceover into a 3D animated short." },
+  "plugins": [
+    {
+      "name": "cartoon-audio-short",
+      "source": "./",
+      "description": "Make a vertical 3D animated short from an idea or a voiceover: ideas, script, characters, sets, sound effects and a finished MP4."
+    }
+  ]
+}
