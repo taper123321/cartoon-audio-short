@@ -1,12 +1,12 @@
 {
   "name": "cartoon-audio-short",
   "owner": { "name": "taper123321" },
-  "metadata": { "description": "A Claude Code skill that turns a voiceover into a 3D animated short." },
+  "metadata": { "description": "Claude Code skills that turn a transcript or a voiceover into vertical animated videos." },
   "plugins": [
     {
       "name": "cartoon-audio-short",
       "source": "./",
-      "description": "Make a vertical 3D animated short from an idea or a voiceover: ideas, script, characters, sets, sound effects and a finished MP4."
+      "description": "Two skills for vertical animated videos: a pasted transcript becomes a captioned 2D series with cliffhangers and local AI voices, and your own voiceover becomes a 3D short."
     }
   ]
 }

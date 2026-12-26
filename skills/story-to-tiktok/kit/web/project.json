@@ -1,0 +1,13 @@
+{
+  "lang": "ru",
+  "highlight": "#ffcf2e",
+  "captionY": 1395,
+  "roles": {
+    "m": { "voice": "young man in his early twenties, male voice, telling a true story that happened to him, fast, emotional, natural", "color": "#ffffff", "rate": 1.06, "tempo": 1.2 },
+    "l": { "voice": "adult woman, soft feminine female voice, high pitch, actress", "color": "#ffc2d4", "rate": 1.0, "tempo": 1.05 }
+  },
+  "cardSounds": [["sub_hit", 0.02, 1], ["whoosh", 0, -5], ["musicbox", 0.3, -3, { "k": 1 }], ["heartbeat", 0.75, -2], ["heartbeat", 1.55, -2]],
+  "parts": {
+    "s1": { "name": "Часть_1_Ключи", "tail": 1.9, "black": 0.5, "card": { "top": "ЧАСТЬ 2", "sub": "УЖЕ В ПРОФИЛЕ", "note": "узнай, кто открыл дверь" } }
+  }
+}

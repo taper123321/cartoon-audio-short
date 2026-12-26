@@ -1,6 +1,6 @@
 ---
 name: cartoon-audio-short
-description: Make a vertical 3D animated short with modern, semi-realistic stylised characters. Offers 10 ideas, writes the script, then turns the user's voiceover into a finished MP4 with realistic ambience and sound effects (no music). Use for any animated short, cartoon short or animated story video request.
+description: Make a vertical 3D animated short with modern, semi-realistic stylised characters. Offers 10 ideas, writes the script, then turns the user's voiceover into a finished MP4 with realistic ambience and sound effects (no music). Use for any animated short, cartoon short or animated story video request. For a pasted transcript or story that should become a captioned TikTok series, use story-to-tiktok.
 ---
 
 # Animated short: idea → script → voiceover → finished MP4
