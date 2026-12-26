@@ -48,7 +48,7 @@ In order of preference:
 
 Drama 3 is free for non-commercial use and for small businesses; its licence asks for the line "Built with Fish Audio" and the licence notice in the description. Check the current text on the model page.
 
-- `python tools/say.py s1 21` (one part, up to about 3 minutes per pass), then `python tools/check.py voice/s1_21.wav`: words, pace and pitch of every line.
+- `python tools/say.py s1 21 22 23` (one part, up to about 3 minutes per pass), then `python tools/check.py voice/s1_*.wav`: words, pace and pitch of every line, and a verdict per role. The same text can come out acted or completely flat depending on the seed, so always make 2-3 takes and use the liveliest one with all words. Never ship a take marked FLAT.
 - Roles with few lines come out wrong inside a long take (a woman with a man's voice). Record each alone for all parts at once, so it stays the same person: `python tools/say.py all 31 --role l`. Check the pitch: roughly 85-160 Hz for a man, 180-280 for a woman; higher when shouting.
 - `script/s1.tune.json`: `{"takes":{"def":21,"l":"all-l_31"},"gap":{"a12":0.35,"a12~":0.4},"tempo":{"a6":1.05},"rate":{},"gain":{}}`. `gap.id` is the pause after a line, `gap["id~"]` the longest pause inside it. Keep long pauses only where silence scares. Global speed: `tempo` 1.1-1.25 and `rate` 1.0-1.08 per role in `project.json`.
 - `python tools/assemble.py s1` → `work/s1/voice.wav` and the time of every word. While the model loads, use `--fake` and start drawing.
