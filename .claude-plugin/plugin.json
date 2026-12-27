@@ -1,7 +1,7 @@
 {
   "name": "cartoon-audio-short",
   "description": "Two skills for vertical animated videos: a pasted transcript becomes a captioned 2D series with cliffhangers and local AI voices, and your own voiceover becomes a 3D short.",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "author": { "name": "taper123321", "url": "https://github.com/taper123321" },
   "homepage": "https://github.com/taper123321/cartoon-audio-short",
   "repository": "https://github.com/taper123321/cartoon-audio-short",

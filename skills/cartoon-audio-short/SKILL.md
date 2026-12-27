@@ -38,7 +38,7 @@ Copy the kit into a project folder in the session (`<skill>` = this folder): `cp
 Needs Node 22+, Python with numpy and Pillow (`pip install --user numpy pillow`), ffmpeg (or `pip install --user imageio-ffmpeg`), Google Chrome or Edge, and `npm i -g playwright-core`. Rendering uses the graphics card; `SOFTWARE_GL=1` falls back to the processor (much slower).
 
 ### 4.1 Timing
-`python tools/timing.py voice.mp3 script.txt` → `web/timing.json`, a start and end frame per word. Uses faster-whisper when installed, otherwise lines up the script with the pauses (about 1 frame accurate on clean speech). Check that printed phrases end where the pauses are. No voice yet? `python tools/fake_voice.py script.txt voice.wav` makes placeholder babble to test with; never deliver it as the final voice.
+`python tools/timing.py voice.mp3 script.txt` → `web/timing.json`, a start and end frame per word. Uses faster-whisper when installed, otherwise lines up the script with the pauses (about 1 frame accurate on clean speech). Check that printed phrases end where the pauses are. No voice yet? `python tools/fake_voice.py script.txt voice.wav` makes placeholder babble to test with; time it with `python tools/timing.py voice.wav script.txt --no-asr`, because speech recognition finds no words in it. Never deliver it as the final voice.
 
 ### 4.2 Story (`web/story.js`)
 The shipped file is a complete worked example ("The 3 A.M. Knock"). Keep its four parts:
