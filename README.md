@@ -17,6 +17,8 @@ The voices come from your own recording or from a model on your computer. It was
 
 If the story belongs to someone else, get permission or credit the author.
 
+**Sponsor banner (optional).** Send the banner file together with the sponsor's rules, and Claude places it in every part the way those rules say: times, size, position, sound, background removal. Every sponsor is different, so you bring both each time. If you do not mention a banner, nothing is added.
+
 ## cartoon-audio-short
 
 ![Frames from the worked example, "The 3 A.M. Knock"](preview.jpg)
